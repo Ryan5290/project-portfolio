@@ -1,27 +1,28 @@
 *,
 *::before,
 *::after {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 * {
-  margin: 0;
+    margin: 0;
 }
 
 html {
-  -webkit-text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
 }
 
 body {
-  min-height: 100vh;
-  line-height: 1.5;
-  font-family: "Inter", system-ui, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  background-color: #0E1116;
+    min-height: 100vh;
+    line-height: 1.5;
+    font-family: "Inter", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-color: #0E1116;
+    padding: 1em 1em;
 }
 
 h1, h2, h3 {
-  font-family: "Space Grotesk", sans-serif;
+    font-family: "Space Grotesk", sans-serif;
 }
 
 img,
@@ -29,15 +30,15 @@ picture,
 video,
 canvas,
 svg {
-  display: block;
-  max-width: 100%;
+    display: block;
+    max-width: 100%;
 }
 
 input,
 button,
 textarea,
 select {
-  font: inherit;
+    font: inherit;
 }
 
 /* Font colours */
@@ -50,13 +51,18 @@ nav a {
     color: #A3A8B3;
 }
 
+.overline {
+    color: #FFB454;
+}
 
+/* Header */
 header {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    padding: 1.5em 1em;
+    padding: 0;
+    padding-bottom: 1em;
 }
 
 header > a {
@@ -77,5 +83,16 @@ nav li {
 
 header a {
     text-decoration: none;
+}
+
+/* Main */
+main {
+    padding-top: 2em;
+}
+
+.overline {
+    font-size: 0.8125;
+    font-weight: 600;
+    text-transform: uppercase;
 }
 
