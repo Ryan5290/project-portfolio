@@ -15,8 +15,12 @@ html {
 body {
   min-height: 100vh;
   line-height: 1.5;
-  /* font-family: system-ui, sans-serif; */
+  font-family: "Inter", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: "Space Grotesk", sans-serif;
 }
 
 img,
@@ -34,3 +38,8 @@ textarea,
 select {
   font: inherit;
 }
+
+nav {
+    display: flex;
+}
+
