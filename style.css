@@ -41,7 +41,8 @@ select {
 }
 
 /* Font colours */
-header > a {
+header > a,
+header a:hover {
     color: #EDEDE8;
 }
 
@@ -55,10 +56,23 @@ header {
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
+    padding: 1.5em 1em;
 }
 
-nav {
+header > a {
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+nav > ul {
     display: flex;
+    gap: 10px;
+}
+
+nav li {
+    list-style-type: none;
+    font-size: 1rem;
+    font-weight: 400;
 }
 
 header a {
