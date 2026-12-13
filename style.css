@@ -17,7 +17,6 @@ body {
     line-height: 1.5;
     font-family: "Inter", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
-    background-color: #0E1116;
     margin: 1em 1em;
 }
 
@@ -41,10 +40,16 @@ select {
     font: inherit;
 }
 
+body, 
+.intro-btn-contact {
+    background-color: #0E1116;
+}
+
 /* Font colours */
 header > a,
 header a:hover,
-h1 {
+h1,
+.intro-btn-contact {
     color: #EDEDE8;
 }
 
@@ -92,6 +97,11 @@ main {
     padding-top: 2em;
 }
 
+section {
+    margin-bottom: 3.5em;
+}
+
+/* Section intro */
 .overline {
     font-size: 0.8125;
     font-weight: 600;
@@ -111,8 +121,37 @@ h1 {
     margin-top: 0.5em;
 }
 
-
-section {
-    margin-bottom: 3.5em;
+.intro-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 2em;
+    border: none;
+    border-radius: 8px;
 }
+
+.intro-btn {
+    height: 3rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.intro-btn-project {
+    background-color: #FFB454;
+}
+
+.intro-btn-contact {
+    border: 1px solid #3A4250;
+}
+
+/* Section projects */
+
+
+
+
+/* Section skills */
+
+
 
