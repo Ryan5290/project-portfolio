@@ -18,7 +18,7 @@ body {
     font-family: "Inter", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     background-color: #0E1116;
-    padding: 1em 1em;
+    margin: 1em 1em;
 }
 
 h1, h2, h3 {
@@ -43,11 +43,13 @@ select {
 
 /* Font colours */
 header > a,
-header a:hover {
+header a:hover,
+h1 {
     color: #EDEDE8;
 }
 
-nav a {
+nav a,
+.hero-text {
     color: #A3A8B3;
 }
 
@@ -62,7 +64,7 @@ header {
     align-items: center;
     justify-content: space-between;
     padding: 0;
-    padding-bottom: 1em;
+    margin-bottom: 1em;
 }
 
 header > a {
@@ -94,5 +96,23 @@ main {
     font-size: 0.8125;
     font-weight: 600;
     text-transform: uppercase;
+}
+
+h1 {
+    font-size: 2.125rem;
+    font-weight: 700;
+    margin-top: 0.5em;
+    line-height: 1.1;
+}
+
+.hero-text {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-top: 0.5em;
+}
+
+
+section {
+    margin-bottom: 3.5em;
 }
 
