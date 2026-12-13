@@ -17,6 +17,7 @@ body {
   line-height: 1.5;
   font-family: "Inter", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  background-color: #0E1116;
 }
 
 h1, h2, h3 {
@@ -39,7 +40,26 @@ select {
   font: inherit;
 }
 
+/* Font colours */
+header > a {
+    color: #EDEDE8;
+}
+
+nav a {
+    color: #A3A8B3;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
 nav {
     display: flex;
+}
+
+header a {
+    text-decoration: none;
 }
 
