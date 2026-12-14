@@ -90,6 +90,7 @@ header > a {
 nav > ul {
     display: flex;
     gap: 10px;
+    padding: 0;
 }
 
 nav li {
@@ -119,7 +120,7 @@ h2 {
 
 /* Section intro */
 .overline {
-    font-size: 0.8125;
+    font-size: 0.8125rem;
     font-weight: 600;
     text-transform: uppercase;
 }
@@ -174,6 +175,7 @@ h1 {
     margin-bottom: 1em;
     background-color: #171b22;
     max-width: 25rem;
+    
 }
 
 .project-card > img {

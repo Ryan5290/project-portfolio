@@ -13,7 +13,7 @@ Personal portfolio for a junior frontend developer.
 ![Screenshot of the portfolio on desktop and mobile](screenshot.png)
 
 ## Built with
-HTML, CSS, a little JavaScript. Hosted on Netlify.
+HTML and CSS. Hosted on Netlify.
 
 ## What I focused on
 - Mobile-first, responsive layout
