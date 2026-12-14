@@ -67,7 +67,8 @@ footer > p,
 }
 
 .overline,
-.project-link {
+.project-link,
+.contact-link {
     color: #FFB454;
 }
 
@@ -175,6 +176,14 @@ h1 {
     max-width: 25rem;
 }
 
+.project-card > img {
+  display: block;
+  width: 100%;
+  height: 200px;        
+  object-fit: cover;
+  object-position: top;
+}
+
 .project-card,
 .project-card > img {
     border-radius: 12px;
@@ -232,17 +241,43 @@ h1 {
 
 
 /* Section skills */
+.skills-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: start;
+    padding: 0;
+    margin-bottom: 1.5em;
+}
 
+.skills-chips li {
+    list-style-type: none;
+    padding: 1em 1.5em;
+}
 
-
-
-
+.skills-chips li,
+.contact {
+    border-radius: 12px;
+    border: 1px solid #2A303B;
+    background-color: #171b22;
+}
 
 /* Section Contact */
+.contact {
+    padding: 1em;
+    padding-bottom: 2em;
+}
 
+.contact > p {
+    margin-bottom: 1em;
+}
 
-
-
+.contact-link {
+    font-size: 1em;
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 1em;
+}
 
 /* Footer */
 footer {
