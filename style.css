@@ -329,8 +329,11 @@ footer > hr {
     }
 
     .intro-links {
-        flex-direction: row;
-        gap: 1em;
+        display: grid;
+        grid-auto-flow: column; 
+        grid-auto-columns: 1fr; 
+        width: fit-content;     
+        gap: 1rem;
     }
 
     .intro-link {
