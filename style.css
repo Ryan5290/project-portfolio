@@ -49,16 +49,22 @@ body,
 header > a,
 header a:hover,
 h1,
+h2,
+h3,
 .intro-btn-contact {
     color: #EDEDE8;
 }
 
 nav a,
-.hero-text {
+.hero-text,
+.project-card-info > p,
+.project-card-info li,
+footer > p {
     color: #A3A8B3;
 }
 
-.overline {
+.overline,
+.project-link {
     color: #FFB454;
 }
 
@@ -99,6 +105,12 @@ main {
 
 section {
     margin-bottom: 3.5em;
+}
+
+h2 {
+    font-size: 1.625rem;
+    font-weight: 700;
+    margin-bottom: 0.75em;
 }
 
 /* Section intro */
@@ -147,11 +159,100 @@ h1 {
 }
 
 /* Section projects */
+.project-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    justify-content: space-around;
+}
 
+.project-card {
+    margin-bottom: 1em;
+    background-color: #171b22;
+    max-width: 25rem;
+}
 
+.project-card,
+.project-card > img {
+    border-radius: 12px;
+}
+
+.project-card-info {
+    padding: 1em;
+}
+
+.project-card-info > h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+}
+
+.project-card-info > p {
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 1em;
+}
+
+.project-card-info > ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: start;
+    padding: 0;
+    margin-bottom: 1.5em;
+}
+
+.project-card-info li {
+    list-style-type: none;
+    font-size: 0.9375rem;
+    font-weight: 400;
+    border-radius: 999px;
+    border: 1px solid #2A303B;
+    background-color: #171b22;
+    width: fit-content;
+    padding: 0.25em 0.5em;
+}
+
+.project-btns {
+    margin-bottom: 1em;
+}
+
+.project-link-demo {
+    margin-right: 3em;
+}
+
+.project-link {
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+}
 
 
 /* Section skills */
+
+
+
+
+
+
+/* Section Contact */
+
+
+
+
+
+/* Footer */
+footer {
+    font-size: 0.875rem;
+    font-weight: 400;
+    padding-bottom: 1em;
+}
+
+footer > hr {
+    border: none;
+    border-top: 1px solid #2A303B;
+    margin-bottom: 1em;
+}
 
 
 
