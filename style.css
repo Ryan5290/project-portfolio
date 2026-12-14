@@ -51,7 +51,8 @@ header a:hover,
 h1,
 h2,
 h3,
-.intro-btn-contact {
+.intro-btn-contact,
+.skills-chips {
     color: #EDEDE8;
 }
 
@@ -59,7 +60,9 @@ nav a,
 .hero-text,
 .project-card-info > p,
 .project-card-info li,
-footer > p {
+footer > p,
+.skills > p,
+.contact p {
     color: #A3A8B3;
 }
 
