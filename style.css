@@ -8,6 +8,11 @@
     margin: 0;
 }
 
+:focus-visible {
+    outline: 2px solid #FFB454;
+    outline-offset: 2px;
+}
+
 html {
     -webkit-text-size-adjust: 100%;
 }
@@ -165,7 +170,7 @@ h1 {
 }
 
 .intro-link-contact {
-    border: 1px solid #3A4250;
+    border: 1px solid #5A6475;
 }
 
 /* Section projects */
