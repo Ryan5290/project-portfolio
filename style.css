@@ -328,6 +328,20 @@ footer > hr {
         margin-bottom: 6em;
     }
 
+    .intro-links {
+        flex-direction: row;
+        gap: 1em;
+    }
+
+    .intro-link {
+        padding-inline: 1.75rem; 
+        height: 3rem;
+    }
+
+    .project-card-info {
+        padding: 2em;
+    }
+
 }
 
 
