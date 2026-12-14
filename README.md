@@ -20,6 +20,10 @@ HTML and CSS. Hosted on Netlify.
 - Semantic HTML and keyboard-friendly navigation
 - Fast loading: optimised images, no frameworks
 
+## Accessibility
+- Lighthouse accessibility score of 100, plus manual keyboard and zoom testing
+- Contrast checked against WCAG AA
+
 ## Run it locally
 Clone the repo and open `index.html`, or use the VS Code Live Server extension.
 
