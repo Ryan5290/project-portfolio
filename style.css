@@ -280,7 +280,7 @@ h1 {
 }
 
 .contact-link {
-    font-size: 1em;
+    font-size: 1rem;
     font-weight: 600;
     text-decoration: none;
     margin-right: 1em;
@@ -297,6 +297,37 @@ footer > hr {
     border: none;
     border-top: 1px solid #2A303B;
     margin-bottom: 1em;
+}
+
+/* Media Queries */
+@media (min-width: 48em) {
+    header,
+    main,
+    footer {
+        max-width: 70rem;
+        margin-inline: auto;
+    }
+
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.375rem;
+    }
+
+    .overline {
+        font-size: 0.9375rem;
+    }
+
+    section {
+        margin-bottom: 6em;
+    }
+
 }
 
 
